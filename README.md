@@ -31,4 +31,4 @@ I built this tracker to automate repetitive statistical summaries and preserve w
 
 3. **Example output:**
 
- <img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/93f07bf8-1a0a-49f3-be64-66424cadee6c" />
+ <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/93f07bf8-1a0a-49f3-be64-66424cadee6c" />
