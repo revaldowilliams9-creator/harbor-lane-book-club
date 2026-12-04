@@ -19,8 +19,8 @@ I built this tracker to automate repetitive statistical summaries and preserve a
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/revaldowilliams9-creator/Harbor-lane-book-club.git
-   cd Harbor-lane-book-club
+   git clone https://github.com/revaldowilliams9-creator/harbor-lane-book-club.git
+   cd harbor-lane-book-club
    ```
 
 2. **Run the reading tracker:**
