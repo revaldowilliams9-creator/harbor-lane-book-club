@@ -14,19 +14,26 @@ I built this tracker to automate repetitive statistical summaries and preserve w
 * 🐍 `book_club_tracker.py` — Core script that computes reading averages, formats timestamps, and writes output logs.
 * 📄 `minutes.txt` *(auto-generated on first run)* — Plain-text summary report with audit timestamps.
 * 🗄️ `club_stats.json` *(auto-generated on first run)* — Structured JSON history of all recorded weekly sessions.
+* ⚖️ `LICENSE` — MIT License governing the project (visible in the repository).
 
 ## 🚀 Quick Start & Usage
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/revaldowilliams9-creator/Harbor-lane-book-club.git](https://github.com/revaldowilliams9-creator/harbor-lane-book-club.git)
+   git clone https://github.com/revaldowilliams9-creator/harbor-lane-book-club.git
    cd harbor-lane-book-club
+   ```
 
-## Reading Tracker
-python book_club_tracker.py
+2. **Run the tracker:**
+   ```bash
+   python book_club_tracker.py
+   ```
 
-Enter pages read by each member (comma-separated, e.g. 120, 85, 200): 120, 85, 200
+3. **Example output:**
+   ```text
+   Enter pages read by each member (comma-separated, e.g. 120, 85, 200): 120, 85, 200
 
-Average pages read this week: 135.0
-Date: 04 December 2026
-Saved session! Total weeks recorded: 1
+   Average pages read this week: 135.0
+   Date: 04 December 2026
+   Saved session! Total weeks recorded: 1
+   ```
