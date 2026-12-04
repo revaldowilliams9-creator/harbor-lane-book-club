@@ -1,32 +1,23 @@
 # 📚 Harbor Lane Book Club Tracker
 
-A lightweight **Python** utility designed to automate weekly reading statistics, timestamped report generation, and persistent data serialization.
+A lightweight **Python** CLI utility designed to automate weekly reading statistics, timestamped report generation, and persistent JSON session history.
 
 ## 💡 Why I Built This
-I built this tracker to automate repetitive statistical summaries and preserve application state across sessions without setting up a full database server. Combining `datetime` audit logging with `pickle` object serialization allowed me to generate both human-readable reports and reloadable binary snapshots.
+I built this tracker to automate repetitive statistical summaries and preserve weekly reading history across sessions without setting up a full database server. Combining `datetime` audit logging with `json` serialization generates both human-readable reports and structured, reloadable session logs.
 
 ## ✨ Key Features
-* 📊 **Statistical Summary:** Calculates weekly average page counts across member reading logs.
-* 📝 **Automated Reporting:** Generates timestamped human-readable summaries in `minutes.txt` using Python's `datetime` module.
-* 💾 **State Persistence:** Serializes session metrics into `club_stats.pkl` via `pickle` for fast reload and retrieval.
+* 📊 **Statistical Summary:** Calculates weekly average page counts across member reading logs with input validation.
+* 📝 **Automated Reporting:** Appends timestamped human-readable summaries to `minutes.txt` using Python's `datetime` module.
+* 💾 **Persistent Session History:** Saves a cumulative list of weekly reading sessions in `club_stats.json` so past data is never overwritten.
 
 ## 📂 Project Structure
-* 🐍 `book_club_tracker.py` — Core script that computes reading averages, formats timestamps, and writes output artifacts.
-* 📄 `minutes.txt` — Generated plain-text summary report with audit timestamps.
-* 🗄️ `club_stats.pkl` — Serialized binary snapshot of session metrics.
+* 🐍 `book_club_tracker.py` — Core script that computes reading averages, formats timestamps, and writes output logs.
+* 📄 `minutes.txt` *(auto-generated on first run)* — Plain-text summary report with audit timestamps.
+* 🗄️ `club_stats.json` *(auto-generated on first run)* — Structured JSON history of all recorded weekly sessions.
 
 ## 🚀 Quick Start & Usage
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/revaldowilliams9-creator/harbor-lane-book-club.git
-   cd harbor-lane-book-club
-   ```
-
-2. **Run the reading tracker:**
-   ```bash
-   python book_club_tracker.py
-   ```
-## 📸 Live Preview
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/528ce44e-3f8a-4e9c-b03e-7fbabd0cc2be" />
-
+   git clone [https://github.com/revaldowilliams9-creator/Harbor-lane-book-club.git](https://github.com/revaldowilliams9-creator/Harbor-lane-book-club.git)
+   cd Harbor-lane-book-club
