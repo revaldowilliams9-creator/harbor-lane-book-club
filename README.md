@@ -31,9 +31,6 @@ I built this tracker to automate repetitive statistical summaries and preserve w
 
 3. **Example output:**
    ```text
-   Enter pages read by each member (comma-separated, e.g. 120, 85, 200): 120, 85, 200
+ <img width="332" height="107" alt="image" src="https://github.com/user-attachments/assets/93f07bf8-1a0a-49f3-be64-66424cadee6c" />
 
-   Average pages read this week: 135.0
-   Date: 04 December 2026
-   Saved session! Total weeks recorded: 1
    ```
